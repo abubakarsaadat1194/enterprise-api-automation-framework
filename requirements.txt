@@ -26,8 +26,6 @@ Faker==40.8.0
 fastjsonschema==2.16.3
 fonttools==4.39.3
 fqdn==1.5.1
-# Editable install with no version control (gmail-checker==1.0)
--e /Users/abubakar/Projects/gmail-checker
 greenlet==3.3.2
 idna==3.4
 iniconfig==2.3.0
